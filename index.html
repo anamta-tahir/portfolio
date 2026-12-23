@@ -2,261 +2,76 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Anamta Tahir – Aspiring Backend Developer - Database Development & Administrative Coordinator</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anamta Tahir | Backend Developer</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@800&family=DM+Sans:wght@400;500;700&display=swap">
 <style>
-:root{
-  --bg:#FFF8E7; --paper:#FFFFFF; --ink:#1A1033; --muted:#4B4166;
-  --violet:#6C3BFF; --pink:#FF3D81; --lime:#C6F432; --sun:#FFD23F; --cyan:#22D3EE;
-  --on-violet:#FFFFFF; --shadow:#1A1033;
-  color-scheme:light;
-  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
-}
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){
-    --bg:#150C2B; --paper:#221544; --ink:#FFF8E7; --muted:#C5BCE0; --shadow:#000000;
-    --violet:#8F6BFF; color-scheme:dark;
-  }
-}
-:root[data-theme="dark"]{--bg:#150C2B;--paper:#221544;--ink:#FFF8E7;--muted:#C5BCE0;--shadow:#000;--violet:#8F6BFF;color-scheme:dark}
-*{box-sizing:border-box}
-html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+:root{--bg:#FFF8E7;--paper:#fff;--ink:#1A1033;--muted:#4B4166;--violet:#6C3BFF;--pink:#FF3D81;--lime:#C6F432;--sun:#FFD23F;--cyan:#22D3EE;color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "DM Sans",system-ui,sans-serif;overflow-x:hidden}
-h1,h2,h3{font-family:"Bricolage Grotesque","DM Sans",system-ui,sans-serif;line-height:1.05;margin:0}
-a{color:inherit}
-a:focus-visible,button:focus-visible{outline:4px solid var(--cyan);outline-offset:3px}
-.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
-nav{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:20px 0}
-.logo{font:800 22px "Bricolage Grotesque",sans-serif;background:var(--pink);color:#fff;padding:6px 14px;border:3px solid var(--ink);border-radius:12px;box-shadow:4px 4px 0 var(--shadow);transform:rotate(-2deg)}
-nav div{display:flex;gap:10px;flex-wrap:wrap}
-nav a{font-weight:700;text-decoration:none;padding:6px 14px;border:3px solid var(--ink);border-radius:999px;background:var(--paper)}
-nav a:hover{background:var(--lime);color:#1A1033}
-
-.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding:40px 0 72px}
-.hero h1{font-size:clamp(44px,7.4vw,92px);font-weight:800;letter-spacing:-.03em}
-.hl{background:var(--sun);color:#1A1033;padding:0 .12em;border-radius:.15em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.08;margin:0}
+a{color:inherit;overflow-wrap:anywhere}
+.wrap{max-width:1080px;margin:0 auto;padding-left:22px;padding-right:22px}
+nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;padding-top:20px}
+.logo,.pill,.st{font-weight:800;border:3px solid var(--ink);border-radius:12px;box-shadow:4px 4px 0 var(--ink)}
+.logo{background:var(--pink);color:#fff;padding:6px 14px;transform:rotate(-2deg)}
+nav div,.links{display:flex;flex-wrap:wrap;gap:10px}
+.pill{display:inline-block;text-decoration:none;background:var(--paper);padding:6px 16px}
+.pill.l{background:var(--lime)}.pill.v{background:var(--violet);color:#fff}
+.pill:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+.hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px;align-items:center;padding-top:44px;padding-bottom:70px}
+h1{font-size:clamp(38px,6.6vw,78px)}
+.hl{background:var(--sun);padding:0 .12em;border-radius:.15em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .hl.p{background:var(--pink);color:#fff}
-.lead{font-size:20px;color:var(--muted);max-width:32em;margin:24px 0 28px}
-.btns{display:flex;gap:14px;flex-wrap:wrap}
-.btn{display:inline-block;font-weight:700;text-decoration:none;padding:14px 24px;border:3px solid var(--ink);border-radius:14px;box-shadow:5px 5px 0 var(--shadow);transition:transform .12s,box-shadow .12s;color:#1A1033}
-.btn.v{background:var(--violet);color:#fff}
-.btn.l{background:var(--lime)}
-.btn:hover{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--shadow)}
-
-.stage{position:relative;display:grid;place-items:center;min-height:440px}
-.blob{position:absolute;width:88%;aspect-ratio:1;background:var(--violet);border:3px solid var(--ink);border-radius:46% 54% 41% 59%/55% 42% 58% 45%;box-shadow:8px 8px 0 var(--shadow)}
-.phone{position:relative;width:230px;aspect-ratio:9/18;background:#1A1033;border:3px solid #1A1033;border-radius:36px;padding:9px;transform:rotate(4deg);box-shadow:8px 8px 0 var(--shadow);outline:3px solid var(--ink)}
-.screen{height:100%;border-radius:28px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
-.map{flex:1.1;position:relative;background:
-  linear-gradient(rgba(108,59,255,.18) 2px,transparent 2px) 0 0/30px 30px,
-  linear-gradient(90deg,rgba(108,59,255,.18) 2px,transparent 2px) 0 0/30px 30px,#CFF3FA}
-.pin{position:absolute;width:22px;height:22px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);border:3px solid #1A1033;animation:hop 1.6s ease-in-out infinite}
-.pin:nth-child(2){animation-delay:.3s}.pin:nth-child(3){animation-delay:.6s}
-@keyframes hop{50%{margin-top:-10px}}
-.list{flex:1;padding:10px;display:grid;gap:7px;align-content:start;background:#fff}
-.row{display:flex;gap:9px;align-items:center;border:2px solid #1A1033;border-radius:11px;padding:6px}
-.thumb{width:28px;height:28px;border-radius:8px;flex:none;border:2px solid #1A1033}
-.row i{display:block;height:7px;border-radius:4px;background:#1A1033;margin:3px 0;width:78px}
-.row i+i{width:48px;opacity:.3}
-.sticker{position:absolute;font:800 16px "Bricolage Grotesque",sans-serif;padding:8px 14px;border:3px solid var(--ink);border-radius:12px;box-shadow:4px 4px 0 var(--shadow);color:#1A1033}
-.s1{background:var(--lime);left:0;top:14%;transform:rotate(-8deg)}
-.s2{background:var(--sun);right:0;top:42%;transform:rotate(6deg)}
-.s3{background:var(--cyan);left:6%;bottom:8%;transform:rotate(-4deg)}
-
-.marquee{background:var(--ink);color:var(--bg);border-block:3px solid var(--ink);overflow:hidden;white-space:nowrap}
-.marquee div{display:inline-block;padding:14px 0;font:800 24px "Bricolage Grotesque",sans-serif;animation:slide 28s linear infinite}
-.marquee span{margin:0 18px}.marquee span:nth-child(3n+1){color:var(--lime)}.marquee span:nth-child(3n+2){color:var(--pink)}.marquee span:nth-child(3n){color:var(--sun)}
+.lead{font-size:20px;color:var(--muted);margin:22px 0 28px}
+.stage{position:relative;height:420px;display:grid;place-items:center}
+.blob{position:absolute;width:min(92%,340px);aspect-ratio:1;background:var(--violet);border:3px solid var(--ink);border-radius:46% 54% 41% 59%/55% 42% 58% 45%;box-shadow:8px 8px 0 var(--ink)}
+.db{position:relative;width:240px;background:var(--ink);color:var(--lime);border:3px solid var(--ink);border-radius:22px;padding:20px;transform:rotate(3deg);box-shadow:8px 8px 0 var(--pink);font:700 15px/2 monospace}
+.st{position:absolute;padding:6px 14px;background:var(--lime)}
+.s1{left:0;top:8%;transform:rotate(-8deg)}.s2{right:0;top:22%;background:var(--sun);transform:rotate(6deg)}.s3{left:4%;bottom:6%;background:var(--cyan);transform:rotate(-4deg)}
+.marquee{background:var(--ink);overflow:hidden;white-space:nowrap;padding:14px 0;font:800 24px "Bricolage Grotesque",sans-serif}
+.marquee div{display:inline-block;animation:slide 26s linear infinite}.marquee span{margin:0 18px;color:var(--lime)}
+.marquee span:nth-child(3n+2){color:var(--pink)}.marquee span:nth-child(3n){color:var(--sun)}
 @keyframes slide{to{transform:translateX(-50%)}}
-
-section{padding:80px 0}
-section h2{font-size:clamp(34px,5vw,58px);font-weight:800;letter-spacing:-.025em;margin-bottom:12px}
-.sub{color:var(--muted);max-width:38em;margin:0 0 40px;font-size:18px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr));gap:26px}
-.card{background:var(--paper);border:3px solid var(--ink);border-radius:20px;box-shadow:8px 8px 0 var(--shadow);overflow:hidden;transition:transform .15s,box-shadow .15s;display:flex;flex-direction:column}
-.card:hover{transform:translate(-3px,-3px);box-shadow:12px 12px 0 var(--shadow)}
-.card header{padding:22px 24px;border-bottom:3px solid var(--ink);color:#1A1033}
-.card.c1 header{background:var(--violet);color:#fff}.card.c2 header{background:var(--pink);color:#fff}.card.c3 header{background:var(--cyan)}
-.card h3{font-size:30px}
-.tech{margin:6px 0 0;font-weight:700;font-size:15px}
-.card .body{padding:22px 24px;flex:1;display:flex;flex-direction:column}
-.card ul{margin:0 0 20px;padding-left:20px}.card li{margin-bottom:8px}
-.links{display:flex;gap:12px;margin-top:auto;flex-wrap:wrap}
-.links a{font-weight:700;text-decoration:none;padding:7px 16px;border:3px solid var(--ink);border-radius:999px;background:var(--lime);color:#1A1033}
-.links a:hover{background:var(--sun)}
-.chips{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}
-.chips li{padding:7px 14px;border:3px solid var(--ink);border-radius:999px;font-weight:700;font-size:15px;color:#1A1033;box-shadow:3px 3px 0 var(--shadow)}
-.chips li:nth-child(4n+1){background:var(--lime)}.chips li:nth-child(4n+2){background:var(--sun)}.chips li:nth-child(4n+3){background:var(--cyan)}.chips li:nth-child(4n){background:#FFA8C8}
-.skillgroup{margin-top:40px}.skillgroup h3{font-size:24px;margin-bottom:14px}
-
-#admin{background:var(--sun);border-block:3px solid var(--ink);color:#1A1033}
-#admin .sub{color:#3A2F10}
-.job{background:#fff;border:3px solid #1A1033;border-radius:20px;box-shadow:8px 8px 0 #1A1033;padding:28px;max-width:760px}
-.job h3{font-size:30px}.job .when{margin:6px 0 16px;font-weight:700;color:#4B4166}
-.job li{margin-bottom:8px}.job ul{margin:0;padding-left:20px}
-#admin .chips li{box-shadow:3px 3px 0 #1A1033;border-color:#1A1033}
-
-.edu{background:var(--paper);border:3px solid var(--ink);border-radius:20px;box-shadow:8px 8px 0 var(--shadow);padding:28px;max-width:760px}
-.edu h3{font-size:26px}.edu p{margin:8px 0 18px;color:var(--muted)}
-
-#contact{text-align:center}
-.big{display:inline-block;font:800 clamp(24px,4.4vw,48px) "Bricolage Grotesque",sans-serif;text-decoration:none;background:var(--pink);color:#fff;padding:14px 28px;border:3px solid var(--ink);border-radius:18px;box-shadow:8px 8px 0 var(--shadow);word-break:break-all;transition:transform .12s,box-shadow .12s}
-.big:hover{transform:translate(4px,4px);box-shadow:3px 3px 0 var(--shadow)}
-.contact-links{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:32px}
-.contact-links a{font-weight:700;text-decoration:none;padding:10px 20px;border:3px solid var(--ink);border-radius:999px;background:var(--lime);color:#1A1033;box-shadow:4px 4px 0 var(--shadow)}
-footer{padding:0 0 40px;text-align:center;color:var(--muted);font-size:15px}
-
-@media (max-width:820px){.hero{grid-template-columns:1fr}.stage{min-height:400px}}
-@media (max-width:480px){
-  .wrap{padding:0 18px}
-  nav{padding:16px 0}
-  .hero{padding:24px 0 40px;gap:24px}
-  .hero h1{font-size:clamp(34px,9vw,92px)}
-  .lead{font-size:18px;margin:18px 0 22px}
-  .btn{padding:12px 20px}
-  .stage{min-height:300px}
-  .phone{width:180px}
-  section{padding:56px 0}
-  section h2{font-size:clamp(28px,8vw,58px)}
-  .card h3{font-size:26px}
-  .job,.edu{padding:20px}
-  .big{padding:12px 18px;font-size:clamp(18px,7vw,48px)}
-}
-@media (prefers-reduced-motion:reduce){.marquee div,.pin{animation:none}html{scroll-behavior:auto}.marquee{overflow-x:auto}}
+section{padding:72px 0}h2{font-size:clamp(32px,5vw,58px);margin-bottom:34px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:28px}
+.card{background:var(--paper);border:3px solid var(--ink);border-radius:20px;box-shadow:8px 8px 0 var(--ink);overflow:hidden;transition:transform .15s}
+.card:hover{transform:rotate(-1deg) translateY(-4px)}
+.card header{padding:20px 22px;border-bottom:3px solid var(--ink)}.card header p{margin:6px 0 0;font-weight:700;font-size:15px}
+.card .body{padding:20px 22px}h3{font-size:28px}
+.v1{background:var(--violet);color:#fff}.v2{background:var(--pink);color:#fff}.v3{background:var(--cyan)}.v4{background:var(--lime)}
+.chips{display:flex;flex-wrap:wrap;gap:12px;list-style:none;padding:0;margin:0}
+.chips li{padding:7px 15px;border:3px solid var(--ink);border-radius:99px;font-weight:700;background:var(--lime);box-shadow:3px 3px 0 var(--ink)}
+.chips li:nth-child(4n+2){background:var(--sun)}.chips li:nth-child(4n+3){background:var(--cyan)}.chips li:nth-child(4n){background:#FFA8C8}
+.sun{background:var(--sun);border-block:3px solid var(--ink)}
+.big{display:inline-block;font-size:clamp(20px,4vw,42px);background:var(--pink);color:#fff;padding:14px 24px;margin-bottom:28px}
+#contact{text-align:center}#contact .links{justify-content:center}
+@media (max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}.stage{height:340px}section{padding:52px 0}}
+@media (prefers-reduced-motion:reduce){.marquee div{animation:none}}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <nav>
-    <span class="logo">Anamta Tahir</span>
-    <div><a href="#mobile">Apps</a><a href="#admin">Coordination</a><a href="#contact">Contact</a></div>
-  </nav>
-
-  <header class="hero">
-    <div>
-      <h2>I build <span class="h2">web apps with solid backends, clean databases</span> and keep teams <span class="h2 p">organized</span>.</h2>
-      <p class="lead">Software engineering student in Karachi. I make cross-platform apps with Flutter and Firebase, and I coordinate meetings, client records and daily reports so projects keep moving.</p>
-      <div class="btns">
-        <a class="btn v" href="#mobile">See my apps</a>
-        <a class="btn l" href="mailto:anamtathr@gmail.com">Email me</a>
-      </div>
-    </div>
-    <div class="stage" role="img" aria-label="Illustration of a city guide mobile app with a map and a list of places">
-      <div class="blob"></div>
-      <div class="phone">
-        <div class="screen">
-          <div class="map">
-            <span class="pin" style="left:28%;top:30%;background:#FF3D81"></span>
-            <span class="pin" style="left:62%;top:48%;background:#FFD23F"></span>
-            <span class="pin" style="left:40%;top:70%;background:#C6F432"></span>
-          </div>
-          <div class="list">
-            <div class="row"><span class="thumb" style="background:#FF3D81"></span><div><i></i><i></i></div></div>
-            <div class="row"><span class="thumb" style="background:#FFD23F"></span><div><i></i><i></i></div></div>
-            <div class="row"><span class="thumb" style="background:#22D3EE"></span><div><i></i><i></i></div></div>
-          </div>
-        </div>
-      </div>
-      <span class="sticker s1">Flutter</span>
-      <span class="sticker s2">Firebase</span>
-      <span class="sticker s3">Google Maps</span>
-    </div>
-  </header>
-</div>
-
-<div class="marquee" aria-hidden="true"><div>
-  <span>Flutter</span><span>Dart</span><span>Firebase</span><span>React</span><span>Node.js</span><span>Excel</span><span>Canva</span><span>Client coordination</span><span>Daily reports</span><span>Meeting minutes</span>
-  <span>Flutter</span><span>Dart</span><span>Firebase</span><span>React</span><span>Node.js</span><span>Excel</span><span>Canva</span><span>Client coordination</span><span>Daily reports</span><span>Meeting minutes</span>
-</div></div>
-
-<section id="mobile"><div class="wrap">
-  <h2>Mobile app development</h2>
-  <p class="sub">Flutter and Dart for cross-platform apps, Firebase for data, and web projects live on Vercel and Render.</p>
-  <div class="grid">
-    <article class="card c1">
-      <header><h3>CityGuide</h3><p class="tech">Flutter, Dart, Firebase</p></header>
-      <div class="body">
-        <ul>
-          <li>Cross-platform app for discovering city attractions and local destinations.</li>
-          <li>Interactive maps and location-based place discovery with the Google Maps API.</li>
-          <li>Firebase for data storage, retrieval and synchronization.</li>
-        </ul>
-        <div class="links"><a href="https://github.com/anamta-tahir/CityGuidee.git">GitHub</a></div>
-      </div>
-    </article>
-    <article class="card c2">
-      <header><h3>Fan Hub Plus</h3><p class="tech">React 19, TypeScript, Node.js, MongoDB</p></header>
-      <div class="body">
-        <ul>
-          <li>Fandom portal with location-aware event discovery using geolocation and Haversine distance.</li>
-          <li>Built across frontend and backend, with MongoDB for structured data.</li>
-          <li>Deployed on Vercel, Render and MongoDB Atlas.</li>
-        </ul>
-        <div class="links"><a href="https://github.com/anamta-tahir/FanHub-OneFandom">GitHub</a><a href="https://fan-hub-plus-theta.vercel.app/">Live site</a></div>
-      </div>
-    </article>
-    <article class="card c3">
-      <header><h3>FurShield</h3><p class="tech">MongoDB, Express.js, React, Node.js</p></header>
-      <div class="body">
-        <ul>
-          <li>Full-stack MERN web application.</li>
-          <li>Responsive interface components connected to backend functionality.</li>
-          <li>API integration to support the project workflow.</li>
-        </ul>
-        <div class="links"><a href="https://github.com/anamta-tahir/Furshield.git">GitHub</a><a href="https://furshield-gules.vercel.app/">Live site</a></div>
-      </div>
-    </article>
-  </div>
-  <div class="skillgroup">
-    <h3>Mobile toolkit</h3>
-    <ul class="chips"><li>Flutter</li><li>Dart</li><li>Firebase</li><li>Material Design</li><li>Google Maps API</li><li>Figma</li><li>Git and GitHub</li><li>Debugging</li><li>Performance optimization</li></ul>
-  </div>
-  <div class="skillgroup">
-    <h3>Also comfortable with</h3>
-    <ul class="chips"><li>React</li><li>Node.js</li><li>TypeScript</li><li>ASP.NET Core</li><li>C#</li><li>MongoDB</li><li>MySQL</li><li>SQL Server</li><li>Azure</li><li>Agile and Scrum</li></ul>
-  </div>
-</div></section>
-
-<section id="admin"><div class="wrap">
-  <h2>Administrative coordination</h2>
-  <p class="sub">Clear records, regular reports and quick answers for clients, so the team can focus on the work.</p>
-  <article class="job">
-    <h3>Administrative Coordinator Intern</h3>
-    <p class="when">DigiCop Solutions, May 2026 – July 2026</p>
-    <ul>
-      <li>Scheduled and coordinated team meetings, and kept follow-ups visible.</li>
-      <li>Managed client details and records in Excel, keeping accounts accurate.</li>
-      <li>Prepared and updated daily reports on client interactions and task progress.</li>
-      <li>Handled day-to-day client communication and passed requirements to the team.</li>
-      <li>Designed client-facing materials and documentation visuals in Canva.</li>
-      <li>Updated business information in the company’s ERP system.</li>
-    </ul>
-  </article>
-  <div class="skillgroup">
-    <h3>Coordination toolkit</h3>
-    <ul class="chips"><li>MS Excel</li><li>Canva</li><li>Minutes of Meeting (MOM)</li><li>Daily reporting</li><li>Client communication</li><li>Team coordination</li><li>ERP data entry</li><li>AI-assisted tools</li></ul>
-  </div>
-</div></section>
-
-<section><div class="wrap">
-  <h2>Education</h2>
-  <article class="edu">
-    <h3>Advanced Diploma in Software Engineering</h3>
-    <p>Aptech Learning, 2023 – Dec 2026 (expected). Specialization in web, full-stack and mobile app development.</p>
-    <ul class="chips"><li>Database Management Systems</li><li>Cross-Platform Mobile Development</li><li>Web Development</li><li>Software Quality Assurance</li><li>Data Structures and Algorithms</li></ul>
-  </article>
-</div></section>
-
-<section id="contact"><div class="wrap">
-  <h2>Let’s work together</h2>
-  <p class="sub" style="margin-inline:auto">Available immediately for mobile or web developer roles and administrative coordination work. Fluent in English.</p>
-  <a class="big" href="mailto:anamtathr@gmail.com">anamtathr@gmail.com</a>
-  <div class="contact-links">
-    <a href="tel:03713715648">0371-3715648</a>
-    <a href="https://www.linkedin.com/in/anamta-tahir-8688ab438/">LinkedIn</a>
-    <a href="https://github.com/anamta-tahir">GitHub</a>
-  </div>
-</div></section>
-<footer>© 2026 Anamta Tahir · Karachi, Pakistan</footer>
+<nav class="wrap"><span class="logo">Anamta Tahir</span><div><a class="pill" href="#projects">Projects</a><a class="pill" href="#skills">Skills</a><a class="pill" href="#experience">Experience</a><a class="pill" href="#contact">Contact</a></div></nav>
+<header class="wrap hero">
+<div><h1>I build <span class="hl">solid backends</span> with <span class="hl p">clean databases</span>.</h1>
+<p class="lead">Software engineering student in Karachi, looking for an entry-level backend developer role.</p>
+<div class="links"><a class="pill v" href="#projects">See my work</a><a class="pill l" href="mailto:anamtathr@gmail.com">Email me</a></div></div>
+<div class="stage" aria-hidden="true"><div class="blob"></div><div class="db">SELECT *<br>FROM talent<br>WHERE name =<br>'Anamta';</div><span class="st s1">C#</span><span class="st s2">SQL</span><span class="st s3">Node.js</span></div>
+</header>
+<div class="marquee" aria-hidden="true"><div><span>C#</span><span>ASP.NET Core</span><span>SQL Server</span><span>Node.js</span><span>MongoDB</span><span>React</span><span>Flutter</span><span>Firebase</span><span>MySQL</span><span>C#</span><span>ASP.NET Core</span><span>SQL Server</span><span>Node.js</span><span>MongoDB</span><span>React</span><span>Flutter</span><span>Firebase</span><span>MySQL</span></div></div>
+<section id="projects"><div class="wrap"><h2>Things I’ve built</h2><div class="grid">
+<article class="card"><header class="v1"><h3>Fan Hub Plus</h3><p>React, TypeScript, Node.js, MongoDB</p></header><div class="body"><p>Fandom portal with dashboards, JWT login, bookmarks, comments and location-aware event discovery.</p><div class="links"><a class="pill l" href="https://github.com/anamta-tahir/FanHub-OneFandom">GitHub</a><a class="pill l" href="https://fan-hub-plus-theta.vercel.app/">Live site</a></div></div></article>
+<article class="card"><header class="v2"><h3>Insurance System</h3><p>C#, ASP.NET Core MVC, SQL Server</p></header><div class="body"><p>Web application for insurance management, built with MVC and connected to SQL Server.</p><div class="links"></div></div></article>
+<article class="card"><header class="v3"><h3>FurShield</h3><p>MongoDB, Express, React, Node.js</p></header><div class="body"><p>Pet care platform for insurance, health records and vet care.</p><div class="links"><a class="pill l" href="https://github.com/anamta-tahir/Furshield">GitHub</a><a class="pill l" href="https://furshield-gules.vercel.app/">Live site</a></div></div></article>
+<article class="card"><header class="v4"><h3>CityGuide</h3><p>Flutter, Dart, Firebase, Google Maps</p></header><div class="body"><p>Mobile app for finding city attractions with maps and location-based search.</p><div class="links"><a class="pill l" href="https://github.com/anamta-tahir/CityGuidee">GitHub</a></div></div></article>
+</div></div></section>
+<section id="skills"><div class="wrap"><h2>My toolkit</h2><ul class="chips"><li>C#</li><li>ASP.NET Core MVC</li><li>Node.js</li><li>Express.js</li><li>PHP</li><li>REST APIs</li><li>SQL Server</li><li>MySQL</li><li>MongoDB</li><li>Firebase</li><li>JavaScript</li><li>TypeScript</li><li>React</li><li>Flutter</li><li>Dart</li><li>Git and GitHub</li><li>Postman</li><li>Figma</li></ul></div></section>
+<section id="experience" class="sun"><div class="wrap"><h2>Experience and education</h2><div class="grid">
+<article class="card"><header class="v1"><h3>Admin Coordinator Intern</h3><p>Digicop, 22 April to 23 July 2026</p></header><div class="body"><p>Handled client communication, records, ERP-related activities and team coordination.</p><div class="links"></div></div></article>
+<article class="card"><header class="v2"><h3>Software Engineering</h3><p>Aptech, expected December 2026</p></header><div class="body"><p>Advanced Diploma with coursework in databases, ASP.NET Core, full-stack and mobile development.</p><div class="links"></div></div></article>
+</div></div></section>
+<section id="contact"><div class="wrap"><h2>Let’s work together</h2>
+<a class="pill big" href="mailto:anamtathr@gmail.com">anamtathr@gmail.com</a>
+<div class="links"><a class="pill l" href="tel:+923713715648">0371-3715648</a><a class="pill l" href="https://www.linkedin.com/in/anamta-tahir-8688ab438/">LinkedIn</a><a class="pill l" href="https://github.com/anamta-tahir">GitHub</a></div></div></section>
 </body>
 </html>
